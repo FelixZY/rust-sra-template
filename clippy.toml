@@ -1,0 +1,6 @@
+# Keep this in sync with rust-toolchain.toml
+msrv = "1.93.1"
+
+# Fail CI on any Clippy warning
+deny-warnings = true
+

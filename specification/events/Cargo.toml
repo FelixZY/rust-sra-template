@@ -1,0 +1,17 @@
+[package]
+name = "app-specification-events"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+
+[features]
+default = []
+test-harness = []
+
+[dependencies]
+app-specification-models = { path = "../models" }
+
+[dev-dependencies]
+app-specification-models = { path = "../models", features = ["test-harness"] }

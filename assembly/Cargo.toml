@@ -1,0 +1,23 @@
+[package]
+name = "app-assembly"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+
+[dependencies]
+app-realization-handlers = { path = "../realization/handlers" }
+app-realization-persistence = { path = "../realization/persistence" }
+app-realization-presentation = { path = "../realization/presentation" }
+app-specification-capabilities = { path = "../specification/capabilities" }
+app-specification-events = { path = "../specification/events" }
+app-specification-models = { path = "../specification/models" }
+
+[dev-dependencies]
+app-realization-handlers = { path = "../realization/handlers", features = ["test-harness"] }
+app-realization-persistence = { path = "../realization/persistence", features = ["test-harness"] }
+app-realization-presentation = { path = "../realization/presentation", features = ["test-harness"] }
+app-specification-capabilities = { path = "../specification/capabilities", features = ["test-harness"] }
+app-specification-events = { path = "../specification/events", features = ["test-harness"] }
+app-specification-models = { path = "../specification/models", features = ["test-harness"] }

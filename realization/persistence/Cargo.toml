@@ -1,0 +1,21 @@
+[package]
+name = "app-realization-persistence"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+
+[features]
+default = []
+test-harness = []
+
+[dependencies]
+app-specification-capabilities = { path = "../../specification/capabilities" }
+app-specification-events = { path = "../../specification/events" }
+app-specification-models = { path = "../../specification/models" }
+
+[dev-dependencies]
+app-specification-capabilities = { path = "../../specification/capabilities", features = ["test-harness"] }
+app-specification-events = { path = "../../specification/events", features = ["test-harness"] }
+app-specification-models = { path = "../../specification/models", features = ["test-harness"] }

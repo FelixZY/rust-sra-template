@@ -1,0 +1,19 @@
+[package]
+name = "app-specification-capabilities"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+
+[features]
+default = []
+test-harness = []
+
+[dependencies]
+app-specification-events = { path = "../events" }
+app-specification-models = { path = "../models" }
+
+[dev-dependencies]
+app-specification-events = { path = "../events", features = ["test-harness"] }
+app-specification-models = { path = "../models", features = ["test-harness"] }
